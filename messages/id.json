@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "features": "Fitur",
+    "pricing": "Harga",
+    "login": "Masuk",
+    "getStarted": "Mulai Gratis",
+    "dashboard": "Dashboard",
+    "credits": "Kredit"
+  },
+  "hero": {
+    "badge": "AI Prompt Generator untuk Kreator",
+    "title": "Bantu Kreator",
+    "titleHighlight": "Generate Storyboard & Video Prompt",
+    "titleEnd": "dengan AI",
+    "subtitle": "Kelapkelip hadir untuk membantu kreator generate storyboard prompt dan video prompt berkualitas tinggi. Cukup isi detail produk, pilih template, dan biarkan AI menulis skrip storyboard + video prompt profesional untuk konten afiliasi kamu.",
+    "cta": "Coba Gratis Sekarang",
+    "ctaSub": "Tidak perlu kartu kredit",
+    "watchDemo": "Lihat Demo",
+    "statsClips": "Prompt dibuat",
+    "statsUsers": "Kreator aktif",
+    "statsRating": "Rating kepuasan"
+  },
+  "features": {
+    "title": "Kenapa Kreator Pakai Kelapkelip",
+    "subtitle": "Kami bantu kamu generate storyboard dan video prompt dalam hitungan detik. Tinggal isi produk, dapatkan skrip siap pakai.",
+    "ai": { "title": "Storyboard Prompt AI", "desc": "Generate storyboard prompt cinematic profesional. AI otomatis bikin skrip per-scene dengan deskripsi visual, durasi, dan transisi." },
+    "manual": { "title": "Video Prompt Generator", "desc": "Dari storyboard yang sama, AI generate 2 gaya video prompt berbeda — Dynamic Review untuk konten review bertenaga, Cinematic Showcase untuk tampilan premium." },
+    "ratio": { "title": "Template Siap Pakai", "desc": "Pilih dari berbagai template prompt yang sudah dioptimalkan untuk afiliasi. Atau tulis prompt template custom sesuai kebutuhan kamu." },
+    "fast": { "title": "Hasil Langsung Salin", "desc": "Storyboard dan video prompt langsung muncul setelah generate. Tinggal salin dan tempel ke tools AI video favorit kamu." }
+  },
+  "howItWorks": {
+    "title": "Cara Generate Prompt",
+    "subtitle": "Tiga langkah simpel — dari ide produk ke storyboard dan video prompt siap pakai.",
+    "step1Title": "Pilih Template",
+    "step1Desc": "Pilih template prompt yang sesuai dengan produk kamu. Ada berbagai template untuk afiliasi, review, dan showcase.",
+    "step2Title": "Isi Detail Produk",
+    "step2Desc": "Masukkan nama produk, keunggulan, background, karakter, dan jumlah scene. Atau tulis prompt custom sendiri.",
+    "step3Title": "Generate & Copy",
+    "step3Desc": "AI langsung generate storyboard prompt + 2 video prompt. Tinggal copy dan gunakan di tools AI video atau AI image generator."
+  },
+  "pricing": {
+    "title": "Harga Sederhana",
+    "subtitle": "Bayar sesuai pemakaian, tanpa biaya langganan bulanan. Cocok untuk kreator dari pemula sampai pro.",
+    "creditsLabel": "kredit",
+    "aiMode": "Generate Prompt (AI)",
+    "manualMode": "Prompt Custom",
+    "perVideo": "per prompt",
+    "buyCredits": "Beli Kredit",
+    "popular": "Populer"
+  },
+  "cta": {
+    "title": "Siap generate prompt pertama kamu?",
+    "subtitle": "Bergabung dengan ribuan kreator yang sudah pakai kelapkelip untuk generate storyboard dan video prompt afiliasi.",
+    "button": "Mulai Sekarang — Gratis"
+  },
+  "footer": {
+    "tagline": "AI prompt generator untuk membantu kreator bikin storyboard dan video prompt afiliasi dengan cepat.",
+    "product": "Produk",
+    "features": "Fitur",
+    "changelog": "Changelog",
+    "company": "Ikuti Kami",
+    "legal": "Legal",
+    "privacy": "Privasi",
+    "terms": "Syarat & Ketentuan",
+    "rights": "Hak Cipta Dilindungi."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "login": "Log In",
+    "getStarted": "Get Started Free",
+    "dashboard": "Dashboard",
+    "credits": "Credits"
+  },
+  "hero": {
+    "badge": "AI Prompt Generator for Creators",
+    "title": "Help Creators",
+    "titleHighlight": "Generate Storyboard & Video Prompts",
+    "titleEnd": "with AI",
+    "subtitle": "Kelapkelip helps creators generate high-quality storyboard prompts and video prompts. Just fill in product details, pick a template, and let AI write professional storyboard scripts + video prompts for your affiliate content.",
+    "cta": "Try Free Now",
+    "ctaSub": "No credit card required",
+    "watchDemo": "Watch Demo",
+    "statsClips": "Prompts created",
+    "statsUsers": "Active creators",
+    "statsRating": "Satisfaction rating"
+  },
+  "features": {
+    "title": "Why Creators Use Kelapkelip",
+    "subtitle": "We help you generate storyboard and video prompts in seconds. Just enter product details, get ready-to-use scripts.",
+    "ai": { "title": "AI Storyboard Prompts", "desc": "Generate professional cinematic storyboard prompts. AI automatically creates per-scene scripts with visual descriptions, duration, and transitions." },
+    "manual": { "title": "Video Prompt Generator", "desc": "From the same storyboard, AI generates 2 distinct video prompt styles — Dynamic Review for energetic reviews, Cinematic Showcase for premium looks." },
+    "ratio": { "title": "Ready-to-Use Templates", "desc": "Choose from various optimized prompt templates for affiliate marketing. Or write your own custom prompt template." },
+    "fast": { "title": "Instant Copy Results", "desc": "Storyboard and video prompts appear instantly after generation. Just copy and paste into your favorite AI video tools." }
+  },
+  "howItWorks": {
+    "title": "How to Generate Prompts",
+    "subtitle": "Three simple steps — from product idea to storyboard and video prompts ready to use.",
+    "step1Title": "Pick a Template",
+    "step1Desc": "Select a prompt template that fits your product. Various templates available for affiliate, review, and showcase content.",
+    "step2Title": "Fill Product Details",
+    "step2Desc": "Enter product name, advantages, background, character, and scene count. Or write your own custom prompt.",
+    "step3Title": "Generate & Copy",
+    "step3Desc": "AI instantly generates storyboard prompt + 2 video prompts. Just copy and use in AI video tools or AI image generators."
+  },
+  "pricing": {
+    "title": "Simple Pricing",
+    "subtitle": "Pay as you go, no monthly fees. Perfect for creators from beginner to pro.",
+    "creditsLabel": "credits",
+    "aiMode": "Generate Prompt (AI)",
+    "manualMode": "Custom Prompt",
+    "perVideo": "per prompt",
+    "buyCredits": "Buy Credits",
+    "popular": "Popular"
+  },
+  "cta": {
+    "title": "Ready to generate your first prompt?",
+    "subtitle": "Join thousands of creators already using kelapkelip to generate storyboard and video prompts for affiliate content.",
+    "button": "Get Started Now — Free"
+  },
+  "footer": {
+    "tagline": "AI prompt generator helping creators make storyboard and video prompts for affiliate content fast.",
+    "product": "Product",
+    "features": "Features",
+    "changelog": "Changelog",
+    "company": "Follow Us",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms & Conditions",
+    "rights": "All rights reserved."
+  }
+}
